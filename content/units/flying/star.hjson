@@ -49,5 +49,6 @@ weapons: [
     type: BuildWeapon
     rotate: true
     layerOffset: -0.0001
+    shootY: 0
       }
 ]
