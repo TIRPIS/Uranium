@@ -3,7 +3,7 @@ description: .
 buildSpeed: 2.8
 drawBuildBeam: false
 health: 8000
-armor: 7
+armor: 20
 speed: 1.1
 drag: 0.08
 flying: true
@@ -15,7 +15,7 @@ lowAltitude: true
 rotateSpeed: 1.3
 engineSize: 4
 engineOffset: 26.5
-faceTarget: true
+faceTarget: false
 research: {
 parent: planet
 objectives: [
@@ -73,16 +73,16 @@ shootCone: 1
         bullet: {
 type: RailBulletType
 shootEffect: shootSmokeSquareBig
-shootEffectColor: bf92f9
+shootColor: bf92f9
 length: 256
 pointEffectSpace: 40
 pierceEffect: thoriumShoot
 pointEffect: lancerLaserShootSmoke
-pointEffectColor: bf92f9
+pointColor: bf92f9
 hitEffect: massiveExplosion
-hitEffectColor: bf92f9
+hitColor: bf92f9
 smokeEffect: shootSmokeTitan
-smokeEffectColor: bf92f9
+smokeColor: bf92f9
 damage: 100
 pierceDamageFactor: 0.25
 }
