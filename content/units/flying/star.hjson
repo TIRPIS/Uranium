@@ -111,12 +111,12 @@ abilities: [
 {
     type: EnergyFieldAbility
     sameTypeHealMult: 0.3
-    statusDuration: 0
+    statusDuration: 90
     healPercent: 100
     maxTargets: 12
     damage: 65
     reload: 80
-    range: 100
+    range: 165
     x: 0
     y: 0
     color: bf92f9
