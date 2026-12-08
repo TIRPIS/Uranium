@@ -1,6 +1,7 @@
 type: flying
 name: Loitering drone
 description: Suiciding against enemies
+createWreck: false
 controller: SuicideAI
             hitSize: 8
             speed: 2.3
