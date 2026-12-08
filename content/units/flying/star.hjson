@@ -30,14 +30,14 @@ moveSoundVolume: 0.4
 engines: [
   {
     x: 8.5
-    y: -22
-    radius: 6
+    y: -23
+    radius: 5.5
 rotation: -90
   }
 {
     x: -8.5
-    y: -22
-    radius: 6
+    y: -23
+    radius: 5.5
 rotation: -90
   }
 ]
@@ -45,23 +45,10 @@ weapons: [
   {
     x: 12
     y: 23
-    laserColor: d8f18c
     mirror: true
-    type: RepairBeamWeapon
+    type: BuildWeapon
     rotate: true
-    targetBuildings: true
-    targetUnits: false
-    autoTarget: false
-    controllable: true
-    reload: 20
-    shootY: 0
-    shootCone: 15
-    beamWidth: 0.8
-    repairSpeed: 2.8
-    fractionRepairSpeed: 0.06
-    bullet: {
-      type: BulletType
-      maxRange: 60
+    layerOffset: -0.0001
       }
     }
 ]
