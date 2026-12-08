@@ -86,4 +86,23 @@ damage: 100
 pierceDamageFactor: 0.25
 }
 }
+{ 
+  name: star-weapon-small
+    type: PointDefenseWeapon
+  reload: 7
+  mirror: true
+  shootY: 1
+  recoil: 0.4
+  x: 15
+  y: -14.5
+shootSound: lasershoot
+targetInterval: 5
+targetSwitchInterval: 5
+ bullet: {
+shootEffect: sparkShoot
+hitEffect: pointHit
+maxRange: 100
+damage: 30
+}
+}
 ]
