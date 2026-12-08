@@ -75,7 +75,7 @@ predictTarget: false
 type: RailBulletType
 shootEffect: shootSmokeSquareBig
 shootColor: bf92f9
-length: 300
+length: 220
 pointEffectSpace: 30
 pierceEffect: thoriumShoot
 pointEffect: lancerLaserShootSmoke
