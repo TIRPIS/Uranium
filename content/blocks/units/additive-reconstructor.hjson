@@ -7,4 +7,5 @@ upgrades: [
   [risso, minke]
   [retusa, oxynoe]
   [caridea, pisces]
+  [asteroid, comet]
   ]
