@@ -115,7 +115,7 @@ abilities: [
     statusDuration: 90
     healPercent: 100
     maxTargets: 12
-    damage: 65
+    damage: 30
     reload: 80
     range: 165
     x: 0
