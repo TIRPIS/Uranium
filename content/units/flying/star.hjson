@@ -1,6 +1,6 @@
 name: Star
 description: .
-buildSpeed: 2.8
+// buildSpeed: 2.8
 health: 8000
 armor: 7
 speed: 1.1
@@ -44,7 +44,7 @@ rotation: -90
 weapons: [
   {
     x: 12
-    y: 23
+    y: 22
     mirror: true
     type: BuildWeapon
     rotate: true
