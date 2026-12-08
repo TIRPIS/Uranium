@@ -7,7 +7,7 @@ drag: 0.08
 flying: true
 accel: 0.15
 targetFlags: [factory]
-hitSize: 20
+hitSize: 28
 itemCapacity: 0
 lowAltitude: true
 rotateSpeed: 1.5
