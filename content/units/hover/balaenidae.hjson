@@ -12,6 +12,7 @@ speed: 0.7
 rotateSpeed: 1
 accel: 0.06
 groundLayer: 60
+faceTarget: false
 health: 18000
 armor: 7
 hitSize: 52
