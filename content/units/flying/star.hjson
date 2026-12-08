@@ -70,6 +70,7 @@ shootSound: explosionObviate
 shootSoundVolume: 0.7
 hitSoundVolume: 0.7
 shootCone: 1
+predictTarget: false
         bullet: {
 type: RailBulletType
 shootEffect: shootSmokeSquareBig
