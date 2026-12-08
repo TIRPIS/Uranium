@@ -1,5 +1,5 @@
 name: Planet
-description: . 
+description: .
 health: 650
 armor: 5
 speed: 0.9
@@ -54,7 +54,8 @@ name: planetweapon
   x: 0
   y: -0.25
 rotateSpeed: 1
-shootSound: shootSap
+shootSound: blockExplodeElectric
+hitSound: acceleratorLightning1
 shootCone: 1
 range: 200
   bullet: {
@@ -71,8 +72,11 @@ hitEffect: mineImpactWave
   hitColor: bf92f9
   color: bf92f9
   despawnEffect: mineImpactWave
-  width: 10
 knockback: 3
+backColor: 665C9F
+frontColor: BF92F9
+width: 8
+height: 24
 }
 }
 ]
