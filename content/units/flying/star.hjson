@@ -1,5 +1,6 @@
 name: Star
 description: .
+buildSpeed: 2.8
 health: 8000
 armor: 7
 speed: 1.1
@@ -11,7 +12,7 @@ hitSize: 46
 itemCapacity: 50
 lowAltitude: true
 rotateSpeed: 1.3
-engineSize: 7
+engineSize: 4
 engineOffset: 26.5
 research: {
 parent: planet
@@ -26,3 +27,41 @@ moveSound: loopThruster
 moveSoundPitchMin: 0.45
 moveSoundPitchMax: 1
 moveSoundVolume: 0.4
+engines: [
+  {
+    x: 8.5
+    y: -22
+    radius: 6
+rotation: -90
+  }
+{
+    x: -8.5
+    y: -22
+    radius: 6
+rotation: -90
+  }
+]
+weapons: [
+  {
+    x: 12
+    y: 23
+    laserColor: d8f18c
+    mirror: true
+    type: RepairBeamWeapon
+    rotate: true
+    targetBuildings: true
+    targetUnits: false
+    autoTarget: false
+    controllable: true
+    reload: 20
+    shootY: 0
+    shootCone: 15
+    beamWidth: 0.8
+    repairSpeed: 2.8
+    fractionRepairSpeed: 0.06
+    bullet: {
+      type: BulletType
+      maxRange: 60
+      }
+    }
+]
