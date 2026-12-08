@@ -39,7 +39,8 @@ y: -1.2
     effectColor: bf92f9
     orbRadius: 1.5
     range: 65
-particles: 0
+    reload: 300
+    particles: 0
     }
 ]
 weapons: [
