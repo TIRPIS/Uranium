@@ -52,4 +52,31 @@ weapons: [
     layerOffset: -0.0001
     shootY: 0
       }
+{   
+name: star-weapon-big
+        reload: 150
+        cooldownTime: 130
+        x: 18
+        y: 3.5
+        shootY: 1
+        rotate: true
+        rotateSpeed: 2.5
+        shake: 2
+        recoil: 2
+        mirror: true
+hitSound: explosionAfflict
+shootSound: explosionObviate
+shootSoundVolume: 0.7
+hitSoundVolume: 0.7
+        bullet: {
+type: RailBulletType
+shootEffect: shootSmokeSquareBig
+length: 256
+pointEffectSpace: 30
+pierceEffect: thoriumShoot
+pointEffect: lancerLaserShootSmoke
+hitEffect: massiveExplosion
+smokeEffect: shootSmokeTitan
+damage: 100
+pierceDamageFactor: 0.25
 ]
