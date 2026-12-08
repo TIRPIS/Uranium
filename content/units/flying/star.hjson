@@ -61,7 +61,7 @@ name: star-weapon-big
         y: 3.5
         shootY: 1
         rotate: true
-        rotateSpeed: 2
+        rotateSpeed: 20
         shake: 2
         recoil: 2
         mirror: true
