@@ -74,7 +74,7 @@ shootCone: 1
 type: RailBulletType
 shootEffect: shootSmokeSquareBig
 shootColor: bf92f9
-length: 256
+length: 300
 pointEffectSpace: 40
 pierceEffect: thoriumShoot
 pointEffect: lancerLaserShootSmoke
@@ -106,4 +106,19 @@ maxRange: 100
 damage: 30
 }
 }
+]
+abilities: [
+{
+    type: EnergyFieldAbility
+    sameTypeHealMult: 0.3
+    statusDuration: 0
+    healPercent: 100
+    maxTargets: 12
+    damage: 65
+    reload: 80
+    range: 180
+    x: 0
+    y: 0
+    color: bf92f9
+    }
 ]
