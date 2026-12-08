@@ -50,5 +50,4 @@ weapons: [
     rotate: true
     layerOffset: -0.0001
       }
-    }
 ]
