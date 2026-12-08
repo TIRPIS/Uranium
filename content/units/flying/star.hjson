@@ -68,15 +68,22 @@ hitSound: explosionAfflict
 shootSound: explosionObviate
 shootSoundVolume: 0.7
 hitSoundVolume: 0.7
+shootCone: 1
         bullet: {
 type: RailBulletType
 shootEffect: shootSmokeSquareBig
+shootEffectColor: bf92f9
 length: 256
-pointEffectSpace: 30
+pointEffectSpace: 40
 pierceEffect: thoriumShoot
 pointEffect: lancerLaserShootSmoke
+pointEffectColor: bf92f9
 hitEffect: massiveExplosion
+hitEffectColor: bf92f9
 smokeEffect: shootSmokeTitan
+smokeEffectColor: bf92f9
 damage: 100
 pierceDamageFactor: 0.25
+}
+}
 ]
