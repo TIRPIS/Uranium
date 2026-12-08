@@ -1,0 +1,29 @@
+plans: [
+  {
+    type: AssemblerUnitPlan
+    unit: flare
+    requirements: [
+    silicon/15
+    ]
+    time: 900
+      }
+    {
+    type: AssemblerUnitPlan
+    unit: mono
+    requirements: [
+    silicon/30
+    lead/15
+    ]
+    time: 2100
+      }
+  {
+    type: AssemblerUnitPlan
+    unit: asteroid
+    requirements: [
+    silicon/15
+    lead/20
+    copper/10
+    ]
+    time: 1500
+      }
+  ]
