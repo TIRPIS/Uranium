@@ -113,7 +113,7 @@ abilities: [
     type: EnergyFieldAbility
     sameTypeHealMult: 0.3
     statusDuration: 90
-    healPercent: 300
+    healPercent: 1.5
     maxTargets: 12
     damage: 30
     reload: 80
