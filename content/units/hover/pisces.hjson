@@ -28,15 +28,6 @@ additive-reconstructor
 ]
 }
 abilities: [
-  {
-    type: MoveEffectAbility
-    teamColor: true
-    effect: missileTrailShort
-    x: 0
-    y: -9
-    interval: 9
-    minVelocity: 0.6
-  }
 {
     type: MoveEffectAbility
     teamColor: true
