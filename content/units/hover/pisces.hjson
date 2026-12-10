@@ -48,12 +48,6 @@ abilities: [
   }
 ]
 engines: [
-  {
-    x: 0
-    y: -9
-    radius: 3
-rotation: -90
-  }
 {
     x: 4.5
     y: -9
