@@ -80,14 +80,34 @@ frontColor: BF92F9
 width: 8
 height: 10
 }
-parts: [{
+parts: [
+{
 suffix: -thing-up
 under: true
 moveY: 2
 moveX: 0
 moveRot: 0
-progress: recoil
+progress: warmup
 mirror: false
-}]
+}
+{
+suffix: -thing-left
+under: true
+moveY: 0
+moveX: -2
+moveRot: 0
+progress: warmup
+mirror: false
+}
+{
+suffix: -thing-right
+under: true
+moveY: 0
+moveX: 2
+moveRot: 0
+progress: warmup
+mirror: false
+}
+]
 }
 ]
