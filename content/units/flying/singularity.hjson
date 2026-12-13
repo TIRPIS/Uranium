@@ -42,6 +42,7 @@ rotation: -90
 weapons: [
   { 
 name: singularity-thing
+layerOffset: -0.001
   reload: 240
   rotate: false
   mirror: false
@@ -82,7 +83,7 @@ height: 10
 }
 parts: [
 {
-suffix: -thing-up
+suffix: singularity-thing-up
 under: true
 moveY: 2
 moveX: 0
@@ -91,7 +92,7 @@ progress: warmup
 mirror: false
 }
 {
-suffix: -thing-left
+suffix: singularity-thing-left
 under: true
 moveY: 0
 moveX: -2
@@ -100,7 +101,7 @@ progress: warmup
 mirror: false
 }
 {
-suffix: -thing-right
+suffix: -right
 under: true
 moveY: 0
 moveX: 2
