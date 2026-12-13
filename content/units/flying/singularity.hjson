@@ -58,6 +58,8 @@ shootCone: 1
 range: 200
 cooldownTime: 60
   bullet: {
+status: electrified
+statusDuration: 300
 buildingDamageMultiplier: 0.80
 splashDamage: 120
 splashDamageRadius: 64
