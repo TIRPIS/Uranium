@@ -73,7 +73,7 @@ speed: 8
 maxRange: 350
   damage: 400
 radius: 80
-  shootEffects: [
+  shootEffect: [
 scatheSlash
 shootSmokeSmite
 ]
@@ -97,6 +97,7 @@ moveY: 2
 moveX: 0
 moveRot: 0
 progress: warmup
+heatProgress: warmup
 mirror: false
 }
 {
@@ -106,6 +107,7 @@ moveY: 0
 moveX: -2
 moveRot: 0
 progress: warmup
+heatProgress: warmup
 mirror: false
 }
 {
@@ -115,6 +117,7 @@ moveY: 0
 moveX: 2
 moveRot: 0
 progress: warmup
+heatProgress: warmup
 mirror: false
 }
 ]
