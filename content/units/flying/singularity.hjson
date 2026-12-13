@@ -91,7 +91,7 @@ trailColor: BF92F9
 }
 parts: [
 {
-suffix: singularity-thing-up
+suffix: -up
 under: true
 moveY: 2
 moveX: 0
@@ -100,7 +100,7 @@ progress: warmup
 mirror: false
 }
 {
-suffix: singularity-thing-left
+suffix: -left
 under: true
 moveY: 0
 moveX: -2
