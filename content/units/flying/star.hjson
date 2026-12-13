@@ -55,6 +55,7 @@ weapons: [
       }
 {   
 name: star-weapon-big
+        singleTarget: true
         reload: 90
         cooldownTime: 30
         x: 18
