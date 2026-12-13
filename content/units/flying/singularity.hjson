@@ -9,8 +9,8 @@ accel: 0.2
 targetFlags: [reactor]
 hitSize: 60
 lowAltitude: true
-rotateSpeed: 1
-engineSize: 6
+rotateSpeed: 0.55
+engineSize: 7
 engineOffset: 34
 research: {
 parent: star
