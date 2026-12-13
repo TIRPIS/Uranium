@@ -132,7 +132,16 @@ layerOffset: 0.001
   reload: 45
   rotate: true
   mirror: true
-  shootY: 3
+  shoot: {
+  type: ShootBarrel
+  shots: 2
+  shotDelay: 0
+  barrelOffset: 0
+  barrels: [
+    2, 13.25, 0,
+    -2, 13.25, 0,
+  ]
+}
   recoil: 0
   ejectEffect: none
   x: 19.25
