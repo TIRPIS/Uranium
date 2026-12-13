@@ -8,6 +8,7 @@ flying: true
 accel: 0.2
 targetFlags: [reactor]
 hitSize: 60
+itemCapacity: 0
 lowAltitude: true
 rotateSpeed: 0.55
 engineSize: 7
@@ -46,11 +47,11 @@ layerOffset: -0.001
   reload: 240
   rotate: false
   mirror: false
-  shootY: 0
+  shootY: 1
   recoil: 2.5
   ejectEffect: none
   x: 0
-  y: 0
+  y: 4
 rotateSpeed: 1
 shootSound: blockExplodeElectric
 hitSound: acceleratorLightning1
@@ -124,5 +125,22 @@ heatProgress: warmup
 mirror: false
 }
 ]
+}
+{
+name: singularity-flak-base
+layerOffset: 0.001
+  reload: 45
+  rotate: true
+  mirror: true
+  shootY: 3
+  recoil: 0
+  ejectEffect: none
+  x: 19.25
+  y: 7
+rotateSpeed: 3
+shootSound: blockExplodeElectric
+hitSound: acceleratorLightning1
+shootCone: 5
+range: 200
 }
 ]
