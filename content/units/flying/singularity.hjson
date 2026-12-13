@@ -80,7 +80,7 @@ shootSmokeSmite
 hitEffect: titanExplosion
   hitColor: bf92f9
   color: bf92f9
-  despawnEffect: TitanExplosion
+  despawnEffect: titanExplosion
 backColor: 665C9F
 frontColor: BF92F9
 width: 16
