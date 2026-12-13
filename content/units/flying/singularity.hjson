@@ -57,7 +57,9 @@ hitSound: acceleratorLightning1
 shootCone: 1
 range: 200
   bullet: {
-buildingDamageMultiplier: 0.85
+buildingDamageMultiplier: 0.80
+splashDamage: 120
+splashDamageRadius: 64
   type: EmpBulletType
 sprite: circle-bullet
 powerDamageScl: 3
@@ -66,20 +68,26 @@ chainEffect: chainEmp
 timeDuration: 720
 timeIncrease: 2.8
 unitDamageScl: 1
-  lifetime: 40
+  lifetime: 45
 speed: 8
 maxRange: 350
   damage: 400
 radius: 80
-  shootEffect: teleportOut
-hitEffect: mineImpactWave
+  shootEffects: [
+scatheSlash
+shootSmokeSmite
+]
+hitEffect: titanExplosion
   hitColor: bf92f9
   color: bf92f9
-  despawnEffect: mineImpactWave
+  despawnEffect: TitanExplosion
 backColor: 665C9F
 frontColor: BF92F9
-width: 8
-height: 10
+width: 16
+height: 16
+trailWidth: 8
+trailLength: 18
+trailColor: BF92F9
 }
 parts: [
 {
