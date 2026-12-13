@@ -47,15 +47,16 @@ layerOffset: -0.001
   rotate: false
   mirror: false
   shootY: 0
-  recoil: 2
+  recoil: 2.5
   ejectEffect: none
   x: 0
-  y: -0.25
+  y: 0
 rotateSpeed: 1
 shootSound: blockExplodeElectric
 hitSound: acceleratorLightning1
 shootCone: 1
 range: 200
+cooldownTime: 60
   bullet: {
 buildingDamageMultiplier: 0.80
 splashDamage: 120
