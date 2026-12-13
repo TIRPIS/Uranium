@@ -1,1 +1,43 @@
+name: Singularity
+description: .
+health: 21000
+armor: 20
+speed: 0.75
+drag: 0.08
+flying: true
+accel: 0.2
 
+hitSize: 46
+itemCapacity: 50
+lowAltitude: true
+rotateSpeed: 1.3
+engineSize: 4
+engineOffset: 26.5
+faceTarget: false
+research: {
+parent: planet
+objectives: [
+exponential-reconstructor
+planet
+]
+}
+researchCostMultiplier: 9
+wreckSoundVolume: 0.9
+moveSound: loopThruster
+moveSoundPitchMin: 0.45
+moveSoundPitchMax: 1
+moveSoundVolume: 0.4
+engines: [
+  {
+    x: 8.5
+    y: -23
+    radius: 5.5
+rotation: -90
+  }
+{
+    x: -8.5
+    y: -23
+    radius: 5.5
+rotation: -90
+  }
+]
