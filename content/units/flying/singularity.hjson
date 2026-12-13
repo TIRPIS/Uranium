@@ -39,3 +39,55 @@ rotation: -90
 rotation: -90
   }
 ]
+weapons: [
+  { 
+name: singularity-thing
+  reload: 240
+  rotate: false
+  mirror: false
+  shootY: 0
+  recoil: 2
+  ejectEffect: none
+  x: 0
+  y: -0.25
+rotateSpeed: 1
+shootSound: blockExplodeElectric
+hitSound: acceleratorLightning1
+shootCone: 1
+range: 200
+  bullet: {
+buildingDamageMultiplier: 0.85
+  type: EmpBulletType
+sprite: circle-bullet
+powerDamageScl: 3
+powerSclDecrease: 0.2
+chainEffect: chainEmp
+timeDuration: 720
+timeIncrease: 2.8
+unitDamageScl: 1
+  lifetime: 40
+speed: 8
+maxRange: 350
+  damage: 400
+radius: 80
+  shootEffect: teleportOut
+hitEffect: mineImpactWave
+  hitColor: bf92f9
+  color: bf92f9
+  despawnEffect: mineImpactWave
+backColor: 665C9F
+frontColor: BF92F9
+width: 8
+height: 10
+}
+parts: [{
+suffix: -thing-up
+under: true
+moveY: 2
+moveX: 0
+moveRot: 0
+progress: recoil
+mirror: false
+}]
+}
+]
