@@ -168,8 +168,8 @@ targetGround: false
 bullet: {
 type: FlakBulletType
 trailChance: -1
-    trailWidth: 3
-    trailLength: 15
+    trailWidth: 2
+    trailLength: 5
     speed: 10
 knockback: 2.5
     lifetime: 40
