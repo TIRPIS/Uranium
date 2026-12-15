@@ -129,6 +129,7 @@ mirror: false
 {
 name: singularity-flak
 layerOffset: 0.001
+range: 200
   reload: 45
   rotate: true
   mirror: true
