@@ -53,9 +53,10 @@ layerOffset: -0.001
   x: 0
   y: 4
 rotateSpeed: 1
-shootSound: blockExplodeElectric
-hitSound: acceleratorLightning1
-despawnSound: acceleratorLightning1
+shootSound: blockExplodeElectricBig
+shootSoundVolume: 1.2
+hitSound: explosionObviate
+despawnSound: explosionObviate
 shootCone: 1
 range: 200
 cooldownTime: 60
@@ -163,9 +164,8 @@ mirror: false
   x: 19.25
   y: 7
 rotateSpeed: 2.5
-shootSound: blockExplodeElectric
-hitSound: acceleratorLightning1
-despawnSound: acceleratorLightning1
+shootSound: blockExplode2
+hitSound: shootDiffuse
 shootCone: 5
 range: 200
 targetGround: false
@@ -206,7 +206,7 @@ buildingDamageMultiplier: 0
       width: 3
       height: 3
       sprite: circle-bullet
-despawnSound: blockExplode1Alt
+despawnSound: shootCyclone
 despawnSoundVolume: 0.6
       }
 }
@@ -226,8 +226,54 @@ range: 200
 shootY: 12
   recoil: 1.5
 rotateSpeed: 1.5
-shootSound: blockExplodeElectric
-hitSound: blockExplode1Alt
+shootSound: shootArtillery
+hitSound: blockExplodeFlammable
+despawnSound: acceleratorLightning1
+shootCone: 5
+ejectEffect: casing3
+bullet:{
+type: FlakBulletType
+collidesGround: true
+collidesAir: false
+status: sapped
+statusDuration: 180
+trailChance: -1
+    trailWidth: 4
+    trailLength: 5
+    speed: 7
+knockback: 3.2
+    lifetime: 45
+    width: 9
+    height: 12
+hitEffect: launchPod
+shootEffect: shootBigSmoke2
+    damage: 60
+    splashDamage: 20
+    splashDamageRadius: 20
+    splashDamagePierce: true
+    despawnSound: explosionTitan
+despawnSoundVolume: 1
+buildingDamageMultiplier: 0.75
+armorMultiplier: 0.6
+}
+}
+{
+name: singularity-canon
+layerOffset: -0.001
+x: -26
+y: -10
+baseRotation: 135
+targetAir: false
+targetGround: true
+rotate: true
+mirror: true
+reload: 75
+range: 200
+shootY: 12
+  recoil: 1.5
+rotateSpeed: 1.5
+shootSound: shootArtillery
+hitSound: blockExplodeFlammable
 despawnSound: acceleratorLightning1
 shootCone: 5
 ejectEffect: casing3
