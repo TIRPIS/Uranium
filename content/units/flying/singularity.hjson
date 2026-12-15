@@ -67,6 +67,7 @@ buildingDamageMultiplier: 0.80
 splashDamage: 120
 splashDamageRadius: 64
   type: EmpBulletType
+hittable: false
 sprite: circle-bullet
 powerDamageScl: 3
 powerSclDecrease: 0.2
