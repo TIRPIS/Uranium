@@ -163,8 +163,46 @@ shootSound: blockExplodeElectric
 hitSound: acceleratorLightning1
 shootCone: 5
 range: 200
+targetGround: false
 bullet: {
-
+type: FlakBulletType
+trailChance: -1
+    trailWidth: 3
+    trailLength: 15
+    speed: 10
+knockback: 2.5
+    lifetime: 95
+    width: 6
+    height: 10
+hitEffect: flakExplosionBig
+shootEffect: shootBigSmoke2
+    splashDamage: 130
+    splashDamageRadius: 28
+    splashDamagePierce: true
+    despawnSound: explosionTitan
+despawnSoundVolume: 1
+buildingDamageMultiplier: 0
+ fragVelocityMin: 0.85
+    fragLifeMin: 0.85
+    fragRandomSpread: 360
+    fragAngle: 30
+    fragBullets: 10
+    fragBullet: {
+      frontColor: E4FFD6
+      backColor: E4FFD6
+      type: ArtilleryBulletType
+      explodeRange: 20
+      speed: 7
+      lifetime: 40
+      splashDamage: 40
+      splashDamageRadius: 20
+      width: 3
+      height: 3
+      sprite: circle-bullet
+despawnSound: blockExplode1Alt
+despawnSoundVolume: 0.6
+      }
+}
 }
 }
 ]
