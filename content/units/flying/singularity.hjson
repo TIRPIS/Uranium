@@ -128,6 +128,8 @@ mirror: false
 }
 {
 name: singularity-flak
+autoTarget: true
+controllable: false
 layerOffset: 0.001
 range: 200
   reload: 45
@@ -165,6 +167,7 @@ hitSound: acceleratorLightning1
 shootCone: 5
 range: 200
 targetGround: false
+collidesGround: false
 bullet: {
 type: FlakBulletType
 trailChance: -1
@@ -177,7 +180,8 @@ knockback: 2.5
     height: 10
 hitEffect: flakExplosionBig
 shootEffect: shootBigSmoke2
-    splashDamage: 130
+    damage: 15
+    splashDamage: 120
     splashDamageRadius: 28
     splashDamagePierce: true
     despawnSound: explosionTitan
