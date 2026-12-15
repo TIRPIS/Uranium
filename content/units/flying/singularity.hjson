@@ -172,7 +172,7 @@ trailChance: -1
     trailLength: 5
     speed: 10
 knockback: 2.5
-    lifetime: 40
+    lifetime: 35
     width: 6
     height: 10
 hitEffect: flakExplosionBig
@@ -187,7 +187,7 @@ buildingDamageMultiplier: 0
     fragLifeMin: 0.85
     fragRandomSpread: 360
     fragAngle: 30
-    fragBullets: 10
+    fragBullets: 5
     fragBullet: {
       frontColor: E4FFD6
       backColor: E4FFD6
