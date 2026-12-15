@@ -214,7 +214,7 @@ name: singularity-canon
 layerOffset: -0.001
 x: 22.5
 y: 25.5
-baseRotation: 45
+baseRotation: -45
 rotate: true
 mirror: true
 reload: 70
