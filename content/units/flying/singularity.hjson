@@ -246,8 +246,6 @@ knockback: 3.2
     width: 9
     height: 12
 hitEffect: launchPod
-//despawnEffect: mineImpactWave
-//despawnColor: FFEDA1
 shootEffect: shootBigSmoke2
     damage: 60
     splashDamage: 20
@@ -255,7 +253,7 @@ shootEffect: shootBigSmoke2
     splashDamagePierce: true
     despawnSound: explosionTitan
 despawnSoundVolume: 1
-buildingDamageMultiplier: 75
+buildingDamageMultiplier: 0.75
 armorMultiplier: 0.6
 }
 }
