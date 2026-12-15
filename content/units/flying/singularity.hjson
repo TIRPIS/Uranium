@@ -230,8 +230,14 @@ hitSound: blockExplode1Alt
 despawnSound: acceleratorLightning1
 shootCone: 5
 ejectEffect: casing3
+targetAir: false
+collidesAir: false
+targetGround: true
+collidesGround: true
 bullet:{
 type: FlakBulletType
+status: sapped
+statusDuration: 180
 trailChance: -1
     trailWidth: 4
     trailLength: 5
@@ -241,8 +247,8 @@ knockback: 3.2
     width: 9
     height: 12
 hitEffect: launchPod
-despawnEffect: mineImpactWave
-despawnColor: FFEDA1
+//despawnEffect: mineImpactWave
+//despawnColor: FFEDA1
 shootEffect: shootBigSmoke2
     damage: 60
     splashDamage: 20
@@ -250,7 +256,7 @@ shootEffect: shootBigSmoke2
     splashDamagePierce: true
     despawnSound: explosionTitan
 despawnSoundVolume: 1
-buildingDamageMultiplier: 0
+buildingDamageMultiplier: 75
 armorMultiplier: 0.6
 }
 }
