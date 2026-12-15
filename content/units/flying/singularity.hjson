@@ -55,6 +55,7 @@ layerOffset: -0.001
 rotateSpeed: 1
 shootSound: blockExplodeElectric
 hitSound: acceleratorLightning1
+despawnSound: acceleratorLightning1
 shootCone: 1
 range: 200
 cooldownTime: 60
@@ -164,6 +165,7 @@ mirror: false
 rotateSpeed: 2.5
 shootSound: blockExplodeElectric
 hitSound: acceleratorLightning1
+despawnSound: acceleratorLightning1
 shootCone: 5
 range: 200
 targetGround: false
@@ -225,5 +227,10 @@ shootY: 12
 rotateSpeed: 1.5
 shootSound: blockExplodeElectric
 hitSound: blockExplode1Alt
+despawnSound: acceleratorLightning1
+shootCone: 5
+bullet:{
+
+}
 }
 ]
