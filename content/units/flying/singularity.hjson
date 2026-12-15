@@ -155,7 +155,7 @@ mirror: false
   ]
 }
   recoil: 0
-  ejectEffect: none
+  ejectEffect: casing3Double
   x: 19.25
   y: 7
 rotateSpeed: 2.5
@@ -163,5 +163,8 @@ shootSound: blockExplodeElectric
 hitSound: acceleratorLightning1
 shootCone: 5
 range: 200
+bullet: {
+
+}
 }
 ]
