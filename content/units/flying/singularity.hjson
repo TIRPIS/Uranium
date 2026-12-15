@@ -127,14 +127,14 @@ mirror: false
 ]
 }
 {
-name: singularity-flak-base
+name: singularity-flak
 layerOffset: 0.001
   reload: 45
   rotate: true
   mirror: true
 parts: [
 {
-suffix: flak-gun
+suffix: -gun
 under: false
 moveY: -2
 moveX: 0
@@ -158,7 +158,7 @@ mirror: false
   ejectEffect: none
   x: 19.25
   y: 7
-rotateSpeed: 3
+rotateSpeed: 2.5
 shootSound: blockExplodeElectric
 hitSound: acceleratorLightning1
 shootCone: 5
