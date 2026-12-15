@@ -217,23 +217,22 @@ layerOffset: -0.001
 x: 22.5
 y: 25.5
 baseRotation: -45
+targetAir: false
+collidesAir: false
+targetGround: true
+collidesGround: true
 rotate: true
 mirror: true
 reload: 70
 range: 200
 shootY: 12
   recoil: 1.5
-  ejectEffect: none
 rotateSpeed: 1.5
 shootSound: blockExplodeElectric
 hitSound: blockExplode1Alt
 despawnSound: acceleratorLightning1
 shootCone: 5
 ejectEffect: casing3
-targetAir: false
-collidesAir: false
-targetGround: true
-collidesGround: true
 bullet:{
 type: FlakBulletType
 status: sapped
