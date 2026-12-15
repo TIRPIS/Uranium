@@ -218,9 +218,7 @@ x: 22.5
 y: 25.5
 baseRotation: -45
 targetAir: false
-collidesAir: false
 targetGround: true
-collidesGround: true
 rotate: true
 mirror: true
 reload: 70
@@ -235,6 +233,8 @@ shootCone: 5
 ejectEffect: casing3
 bullet:{
 type: FlakBulletType
+collidesGround: true
+collidesAir: false
 status: sapped
 statusDuration: 180
 trailChance: -1
