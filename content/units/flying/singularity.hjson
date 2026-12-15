@@ -134,7 +134,7 @@ layerOffset: 0.001
   mirror: true
 parts: [
 {
-suffix: -gun
+suffix: flak-gun
 under: false
 moveY: -2
 moveX: 0
