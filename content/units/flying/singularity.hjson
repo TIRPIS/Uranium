@@ -224,4 +224,5 @@ shootY: 12
 rotateSpeed: 1.5
 shootSound: blockExplodeElectric
 hitSound: blockExplode1Alt
+}
 ]
