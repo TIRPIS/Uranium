@@ -19,7 +19,7 @@ targetInterval: 100
     useAttackRange: false
     shootOnDeath: true
     mirror: false
-    shootCone: 10
+    shootCone: 360
     shake: 0
     bullet: {
       type: LaserBulletType
