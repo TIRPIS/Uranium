@@ -9,7 +9,7 @@ drag: 0.08
 flying: true
 accel: 0.2
 defaultCommand: rebuild
-hitSize: 46
+hitSize: 44
 itemCapacity: 50
 lowAltitude: true
 rotateSpeed: 1.3
