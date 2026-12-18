@@ -7,7 +7,7 @@ range: 240
 rotateSpeed: 12
 shootSound: shootDiffuse
 smokeEffect: shootBigSmoke
-shootEffect: sparkShoot
+shootEffect: colorSparkBig
 shootColor: FEB380
 shootSoundVolume: 0.7
 category: turret
