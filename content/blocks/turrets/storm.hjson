@@ -22,7 +22,7 @@ coolant: {
   type: ConsumeCoolant
   allowGas: false
   allowLiquid: true
-  amount: 0.7
+  amount: 0.25
 }
 coolantMultiplier: 1
 liquidCapacity: 20
