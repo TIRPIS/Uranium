@@ -4,7 +4,7 @@ description: .
 size: 3
 health: 1200
 range: 240
-rotateSpeed: 4
+rotateSpeed: 12
 shootSound: shootDiffuse
 smokeEffect: shootBigSmoke
 shootEffect: sparkShoot
