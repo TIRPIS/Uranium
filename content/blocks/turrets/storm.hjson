@@ -49,12 +49,12 @@ ammoTypes: {
   lead: {
     type: BasicBulletType
     ammoMultiplier: 7
-    width: 4
+    width: 8
     height: 17
     buildingDamageMultiplier: 0.2
     damage: 45
-    speed: 30
-    lifetime: 8
+    speed: 15
+    lifetime: 16
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
     shrinkY: 0
@@ -63,12 +63,12 @@ ammoTypes: {
 titanium: {
     type: BasicBulletType
     ammoMultiplier: 7
-    width: 4
+    width: 8
     height: 17
     buildingDamageMultiplier: 0.2
     damage: 45
-    speed: 30
-    lifetime: 8
+    speed: 15
+    lifetime: 16
     armorMultiplier: 0.6
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
@@ -81,12 +81,12 @@ titanium: {
 uranium: {
     type: BasicBulletType
     ammoMultiplier: 7
-    width: 4
+    width: 8
     height: 17
     buildingDamageMultiplier: 0.2
     damage: 45
-    speed: 30
-    lifetime: 8
+    speed: 15
+    lifetime: 16
     armorMultiplier: 0.2
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
