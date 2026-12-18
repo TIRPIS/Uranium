@@ -69,7 +69,7 @@ titanium: {
     damage: 45
     speed: 30
     lifetime: 8
-    armorMultiplayer: 0.6
+    armorMultiplier: 0.6
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
     shrinkY: 0
@@ -87,7 +87,7 @@ uranium: {
     damage: 45
     speed: 30
     lifetime: 8
-    armorMultiplayer: 0.2
+    armorMultiplier: 0.2
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
     shrinkY: 0
