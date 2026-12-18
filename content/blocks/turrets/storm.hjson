@@ -23,9 +23,9 @@ coolant: {
   type: ConsumeCoolant
   allowGas: false
   allowLiquid: true
-  amount: 0.25
+  amount: 0.35
 }
-coolantMultiplier: 1
+coolantMultiplier: 1.4
 liquidCapacity: 20
 ammoPerShot: 1
   maxAmmo: 45
