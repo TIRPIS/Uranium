@@ -64,8 +64,8 @@ rangeOverride: 10
 hitEffect: pulverize
 speed: 0
 splashDamageRadius: 55
-buildingDamageMultiplier: 1.5
-splashDamagePierce: true
+buildingDamageMultiplier: 0.4
+splashDamagePierce: false
 instantDisappear: true
 splashDamage: 100
 killShooter: true
