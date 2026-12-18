@@ -52,12 +52,48 @@ ammoTypes: {
     width: 4
     height: 17
     buildingDamageMultiplier: 0.2
-    damage: 35
+    damage: 45
     speed: 30
     lifetime: 8
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
     shrinkY: 0
     shrinkX: 0
+      }
+titanium: {
+    type: BasicBulletType
+    ammoMultiplier: 7
+    width: 4
+    height: 17
+    buildingDamageMultiplier: 0.2
+    damage: 45
+    speed: 30
+    lifetime: 8
+    armorMultiplayer: 0.6
+    //shootEffect: shootBig
+   //smokeEffect: shootBigSmoke
+    shrinkY: 0
+    shrinkX: 0
+    hitColor: f6b08a
+    frontColor: f6b08a
+    backColor: f6b08a
+      }
+uranium: {
+    type: BasicBulletType
+    ammoMultiplier: 7
+    width: 4
+    height: 17
+    buildingDamageMultiplier: 0.2
+    damage: 45
+    speed: 30
+    lifetime: 8
+    armorMultiplayer: 0.2
+    //shootEffect: shootBig
+   //smokeEffect: shootBigSmoke
+    shrinkY: 0
+    shrinkX: 0
+    hitColor: D1EFFF
+    frontColor: D1EFFF
+    backColor: D1EFFF
       }
 }
