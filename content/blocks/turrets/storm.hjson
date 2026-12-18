@@ -1,0 +1,63 @@
+type: ItemTurret
+name: Storm
+description: .
+size: 3
+health: 1200
+range: 240
+rotateSpeed: 4
+shootSound: shootDiffuse
+smokeEffect: shootBigSmoke
+shootEffect: sparkShoot
+shootColor: FEB380
+shootSoundVolume: 0.7
+category: turret
+reload: 6.6
+shake: 1
+recoil: 0
+shootY: 8.75
+cooldownTime: 150
+inaccuracy: 1.5
+maxAmmo: 60
+coolant: {
+  type: ConsumeCoolant
+  allowGas: false
+  allowLiquid: true
+  amount: 0.7
+}
+coolantMultiplier: 1
+liquidCapacity: 20
+ammoPerShot: 1
+  maxAmmo: 45
+requirements: [
+uranium/120
+plastanium/400
+titanium/320
+lead/430
+copper/760
+]
+  research: {
+    parent: cyclone
+objectives: [
+{
+type: SectorComplete
+preset: impact0078
+}
+]
+}
+researchMultiplier: 7
+ammoTypes: {
+  lead: {
+    type: BasicBulletType
+    ammoMultiplier: 7
+    width: 4
+    height: 17
+    buildingDamageMultiplier: 0.2
+    damage: 35
+    speed: 30
+    lifetime: 8
+    //shootEffect: shootBig
+   //smokeEffect: shootBigSmoke
+    shrinkY: 0
+    shrinkX: 0
+      }
+}
