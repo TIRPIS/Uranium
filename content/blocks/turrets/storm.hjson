@@ -54,8 +54,8 @@ ammoTypes: {
     height: 17
     buildingDamageMultiplier: 0.2
     damage: 45
-    speed: 15
-    lifetime: 16
+    speed: 10
+    lifetime: 24
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
     shrinkY: 0
@@ -68,16 +68,16 @@ titanium: {
     height: 17
     buildingDamageMultiplier: 0.2
     damage: 45
-    speed: 15
-    lifetime: 16
+    speed: 10
+    lifetime: 24
     armorMultiplier: 0.6
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
     shrinkY: 0
     shrinkX: 0
-    hitColor: f6b08a
-    frontColor: f6b08a
-    backColor: f6b08a
+    hitColor: 74A1E8
+    frontColor: 74A1E8
+    backColor: 74A1E8
       }
 uranium: {
     type: BasicBulletType
@@ -86,8 +86,8 @@ uranium: {
     height: 17
     buildingDamageMultiplier: 0.2
     damage: 45
-    speed: 15
-    lifetime: 16
+    speed: 10
+    lifetime: 24
     armorMultiplier: 0.2
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
