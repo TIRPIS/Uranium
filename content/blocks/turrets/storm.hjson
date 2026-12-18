@@ -7,8 +7,8 @@ range: 240
 rotateSpeed: 12
 shootSound: shootDiffuse
 smokeEffect: shootBigSmoke
-shootEffect: colorSparkBig
-shootColor: FEB380
+shootEffect: hitFlameSmall
+// shootColor: FEB380
 shootSoundVolume: 0.7
 category: turret
 reload: 6.6
@@ -17,6 +17,7 @@ recoil: 0
 shootY: 8.75
 cooldownTime: 150
 inaccuracy: 1.5
+ejectEffect: casing2
 maxAmmo: 60
 coolant: {
   type: ConsumeCoolant
