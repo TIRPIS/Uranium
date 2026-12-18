@@ -65,7 +65,7 @@ hitEffect: pulverize
 speed: 0
 splashDamageRadius: 55
 buildingDamageMultiplier: 0.4
-splashDamagePierce: false
+splashDamagePierce: true
 instantDisappear: true
 splashDamage: 100
 killShooter: true
