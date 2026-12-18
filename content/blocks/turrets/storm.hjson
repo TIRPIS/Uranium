@@ -53,7 +53,7 @@ ammoTypes: {
     width: 8
     height: 17
     buildingDamageMultiplier: 0.2
-    damage: 45
+    damage: 40
     speed: 10
     lifetime: 24
     //shootEffect: shootBig
@@ -67,7 +67,7 @@ titanium: {
     width: 8
     height: 17
     buildingDamageMultiplier: 0.2
-    damage: 45
+    damage: 40
     speed: 10
     lifetime: 24
     armorMultiplier: 0.6
@@ -85,7 +85,7 @@ uranium: {
     width: 8
     height: 17
     buildingDamageMultiplier: 0.2
-    damage: 45
+    damage: 40
     speed: 10
     lifetime: 24
     armorMultiplier: 0.2
