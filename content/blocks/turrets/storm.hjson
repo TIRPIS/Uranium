@@ -97,3 +97,24 @@ uranium: {
     backColor: D1EFFF
       }
 }
+drawer: {
+type: drawTurret
+parts: [
+{
+type: RegionPart
+      suffix: -back
+      mirror: false
+      under: false
+heatProgress: recoil
+}
+{
+type: RegionPart
+      suffix: -gun
+      mirror: false
+      under: true
+      progress: recoil
+heatProgress: recoil
+      moveY: -2
+    }
+]
+}
