@@ -9,7 +9,7 @@ parent: thorium-reactor
 objectives: [
 {
 type: SectorComplete
-preset: impact0078
+preset: mountainairfactory
 }
 ]
 }
