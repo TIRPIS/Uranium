@@ -15,10 +15,13 @@ engineSize: 4.5
 engineOffset: 1
 research: {
 parent: air-factory
+objectives: [
+air-factory
     {
       type: SectorComplete
       preset: impact0078
     }
+    ]
 }
 researchCostMultiplier: 0.5
 circleTarget: true
