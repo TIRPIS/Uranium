@@ -15,6 +15,13 @@ engineSize: 4.5
 engineOffset: 4
 research: {
 parent: asteroid
+objectives: [
+additive-reconstructor
+    {
+      type: SectorComplete
+      preset: mountainairfactory
+    }
+    ]
 }
 //researchCostMultiplier: 3
 researchCost: [
