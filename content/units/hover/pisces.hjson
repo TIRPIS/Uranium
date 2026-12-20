@@ -29,6 +29,10 @@ research: {
   parent: caridea
   objectives: [
 additive-reconstructor
+    {
+      type: onSector
+      preset: sporelake
+    }
 ]
 }
 abilities: [
