@@ -41,7 +41,7 @@ copper/760
 objectives: [
 {
 type: SectorComplete
-preset: impact0078
+preset: sporelake
 }
 ]
 }
