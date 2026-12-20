@@ -20,7 +20,13 @@ tetrative-reconstructor
 star
 ]
 }
-researchCostMultiplier: 12
+//researchCostMultiplier: 12
+researchCost: [
+  item-silicon/99700
+  item-plastanium/56800
+  item-surge-alloy/46500
+  item-phase-fabric/31400
+]
 wreckSoundVolume: 1.2
 moveSound: loopThruster
 moveSoundPitchMin: 0.6
