@@ -49,11 +49,11 @@ titanium/1400
 surge-alloy/580
 ]
 research: {
-    parent: spectre
+    parent: ripple
 objectives: [
 {
 type: SectorComplete
-preset: impact0078
+preset: transitground
 }
 ]
 }
