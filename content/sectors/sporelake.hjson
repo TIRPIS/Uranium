@@ -3,12 +3,12 @@ planet: serpulo
 sector: 269
 difficulty: 6
   research: {
-  parent: missletestsite
+  parent: missiletestsite
   objectives: [
-    
+    retainer
     {
       type: SectorComplete
-      preset: missletestsite
+      preset: missiletestsite
     }
   ]
     }
