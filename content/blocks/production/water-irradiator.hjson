@@ -10,7 +10,7 @@ parent: enrichmenter
 objectives: [
 {
 type: SectorComplete
-preset: impact0078
+preset: transitground
 }
 ]
 }
