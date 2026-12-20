@@ -64,7 +64,13 @@ shootEffect: none
 ]
 research: {
     parent: retusa
-    objectives: [naval-factory]
+    objectives: [
+    naval-factory
+        {
+      type: SectorComplete
+      preset: impact0078
+    }
+    ]
 } 
 researchCostMultiplier: 8
 
