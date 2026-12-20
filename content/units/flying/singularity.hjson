@@ -18,6 +18,10 @@ parent: star
 objectives: [
 tetrative-reconstructor
 star
+    {
+      type: SectorComplete
+      preset: colddesert
+    }
 ]
 }
 //researchCostMultiplier: 12
