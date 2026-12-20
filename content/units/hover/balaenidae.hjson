@@ -32,6 +32,10 @@ research: {
   parent: selachii
   objectives: [
 tetrative-reconstructor
+    {
+      type: SectorComplete
+      preset: colddesert
+    }
 ]
 }
 abilities: [
