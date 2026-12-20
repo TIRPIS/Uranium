@@ -1,0 +1,14 @@
+captureWave: 40
+planet: serpulo
+sector: 84
+difficulty: 8
+  research: {
+  parent: transitground
+  objectives: [
+    omega
+    {
+      type: SectorComplete
+      preset: transitground
+    }
+  ]
+    }
