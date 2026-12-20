@@ -16,7 +16,12 @@ health: 10000
 armor: 4
 hitSize: 41
 canDrown: false
-researchCostMultiplier: 5
+//researchCostMultiplier: 5
+researchCost: [
+  item-silicon/83400
+  item-titanium/72700
+  item-plastanium/62100
+]
 moveSound: loopExtract
 moveSoundVolume: 0.4
 moveSoundPitchMin: 0.5
