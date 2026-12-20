@@ -1,0 +1,14 @@
+//captureWave: 26
+planet: serpulo
+sector: 72
+difficulty: 8
+  research: {
+  parent: sporelake
+  objectives: [
+    uranium-reactor
+    {
+      type: SectorComplete
+      preset: sporelake
+    }
+  ]
+    }
