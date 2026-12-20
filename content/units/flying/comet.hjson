@@ -17,6 +17,7 @@ research: {
 parent: asteroid
 objectives: [
 additive-reconstructor
+asteroid
     {
       type: SectorComplete
       preset: mountainairfactory
