@@ -20,7 +20,12 @@ multiplicative-reconstructor
 comet
 ]
 }
-researchCostMultiplier: 7
+//researchCostMultiplier: 7
+researchCost: [
+  item-silicon/10500
+  item-titanium/6100
+  item-metaglass/2800
+]
 wreckSoundVolume: 0.85
 moveSound: loopThruster
 moveSoundPitchMin: 0.4
