@@ -67,8 +67,8 @@ titanExplosionLarge
 titanSmokeLarge
 ]
 hitColor: FF795E
-    damage: 2000
-    splashDamage: 2000
+    damage: 200
+    splashDamage: 2300
     splashDamageRadius: 110
     splashDamagePierce: true
     status: blasted
