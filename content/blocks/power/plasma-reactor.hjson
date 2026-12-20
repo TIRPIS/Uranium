@@ -64,7 +64,7 @@ research: {
   parent: impactReactor
   objectives: [
     {
-      type: sectorComplete
+      type: SectorComplete
       preset: colddesert
     }
   ]
