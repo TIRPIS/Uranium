@@ -16,7 +16,11 @@ engineOffset: 4
 research: {
 parent: asteroid
 }
-researchCostMultiplier: 3
+//researchCostMultiplier: 3
+researchCost: [
+  item-graphite/2800
+  item-silicon/2800
+]
 wreckSoundVolume: 0.7
 moveSound: loopThruster
 moveSoundPitchMin: 0.4
