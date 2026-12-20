@@ -18,8 +18,8 @@ hitSize: 12
 canDrown: false
 //researchCostMultiplier: 2.5
 researchCost: [
-  item-graphite/2000
-  item-silicon/2000
+  item-graphite/2800
+  item-silicon/2800
 ]
 moveSound: loopExtract
 moveSoundVolume: 0.25
