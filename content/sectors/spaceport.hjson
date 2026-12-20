@@ -1,0 +1,14 @@
+//captureWave: 26
+planet: serpulo
+sector: 199
+difficulty: 10
+  research: {
+  parent: colddesert
+  objectives: [
+    star
+    {
+      type: SectorComplete
+      preset: colddesert
+    }
+  ]
+    }
