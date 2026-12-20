@@ -24,7 +24,7 @@ surge-alloy/10
 consumes: {
 power: 1.4
 items: [
-thorium/6
+thorium/9
 surge-alloy/1
 ]
 }
@@ -48,6 +48,6 @@ flameRadiusIn: 1.1
   ]
 }
 outputItems: [
-uranium/3
-depleted-uranium/2
+uranium/5
+depleted-uranium/4
 ]
