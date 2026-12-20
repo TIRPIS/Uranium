@@ -23,7 +23,12 @@ exponential-reconstructor
 planet
 ]
 }
-researchCostMultiplier: 9
+//researchCostMultiplier: 9
+researchCost: [
+  item-silicon/83400
+  item-titanium/72700
+  item-plastanium/62100
+]
 wreckSoundVolume: 0.9
 moveSound: loopThruster
 moveSoundPitchMin: 0.45
