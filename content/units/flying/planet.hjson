@@ -18,6 +18,10 @@ parent: comet
 objectives: [
 multiplicative-reconstructor
 comet
+    {
+      type: SectorComplete
+      preset: mountainairfactory
+    }
 ]
 }
 //researchCostMultiplier: 7
