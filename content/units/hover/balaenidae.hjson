@@ -17,7 +17,13 @@ health: 18000
 armor: 7
 hitSize: 52
 canDrown: false
-researchCostMultiplier: 8
+//researchCostMultiplier: 8
+researchCost: [
+  item-silicon/99700
+  item-plastanium/56800
+  item-surge-alloy/46500
+  item-phase-fabric/31400
+]
 moveSound: loopExtract
 moveSoundVolume: 0.6
 moveSoundPitchMin: 0.5
