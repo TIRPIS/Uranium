@@ -30,7 +30,7 @@ research: {
   objectives: [
 additive-reconstructor
     {
-      type: onSector
+      type: OnSector
       preset: sporelake
     }
 ]
