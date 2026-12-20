@@ -21,6 +21,10 @@ parent: planet
 objectives: [
 exponential-reconstructor
 planet
+    {
+      type: SectorComplete
+      preset: mountainairfactory
+    }
 ]
 }
 //researchCostMultiplier: 9
