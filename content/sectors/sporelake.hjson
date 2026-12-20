@@ -1,0 +1,14 @@
+//captureWave: 26
+planet: serpulo
+sector: 269
+difficulty: 6
+  research: {
+  parent: missletestsite
+  objectives: [
+    
+    {
+      type: SectorComplete
+      preset: missletestsite
+    }
+  ]
+    }
