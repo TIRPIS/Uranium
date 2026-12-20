@@ -64,8 +64,8 @@ research: {
   parent: impactReactor
   objectives: [
     {
-      type: OnSector
-      preset: impact0078
+      type: sectorComplete
+      preset: colddesert
     }
   ]
 }
