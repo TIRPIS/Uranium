@@ -1,0 +1,15 @@
+//captureWave: 26
+planet: serpulo
+sector: 215
+difficulty: 4
+  research: {
+  parent: mountainairfactory
+  objectives: [
+    kinetic-enrichmenter
+    selachii
+    {
+      type: SectorComplete
+      preset: mountainairfactory
+    }
+  ]
+    }
