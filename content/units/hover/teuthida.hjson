@@ -31,7 +31,7 @@ research: {
   objectives: [
 multiplicative-reconstructor
     {
-      type: OnComplete
+      type: OnSector
       preset: sporelake
     }
 ]
