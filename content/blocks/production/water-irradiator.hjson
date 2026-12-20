@@ -25,7 +25,7 @@ silicon/40
 consumes: {
 power: 0.7
 items: depleted-uranium/1
-liquid: water/0.3
+liquid: water/0.45
 }
 craftTime: 60
 drawer: {
@@ -42,4 +42,4 @@ drawer: {
 }
   ]
 }
-outputLiquid: uranium-water/0.3
+outputLiquid: uranium-water/0.45
