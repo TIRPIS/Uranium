@@ -43,7 +43,7 @@ research: {
 objectives: [
 {
 type: SectorComplete
-preset: impact0078
+preset: missiletestsite
 }
 ]
 }
