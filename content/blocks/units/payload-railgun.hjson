@@ -9,7 +9,7 @@ research: {
   objectives: [
 {
       type: OnSector
-      preset: impact0078
+      preset: mountainairfactory
     }
   ]
 }
