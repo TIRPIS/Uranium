@@ -66,8 +66,8 @@ research: {
   parent: plasma-reactor
   objectives: [
     {
-      type: OnSector
-      preset: impact0078
+      type: SectorComplete
+      preset: spaceport
     }
   ]
 }
