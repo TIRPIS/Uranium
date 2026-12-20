@@ -30,6 +30,10 @@ research: {
   parent: teuthida
   objectives: [
 exponential-reconstructor
+    {
+      type: OnSector
+      preset: mountainairfactory
+    }
 ]
 }
 abilities: [
