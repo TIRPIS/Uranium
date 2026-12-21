@@ -3,7 +3,7 @@ template: MissileUnitType
 flying: true
 speed: 4
 physics: false
-health: 180
+health: 170
 lifetime: 200
 rotateSpeed: 2.4
 homingDelay: 3
@@ -24,7 +24,7 @@ shootSound: wreckFallBig
 shootVolume: 0.8
     bullet: {
       type: ExplosionBulletType
-      splashDamage: 380
+      splashDamage: 300
         splashDamageRadius: 20
       buildingDamageMultiplier: 0.25
       hitEffect: mineBig
@@ -42,7 +42,7 @@ shootVolume: 0.8
       type: BasicBulletType
       speed: 4
       lifetime: 70
-      damage: 25
+      damage: 20
       fragRandomSpread: 360
       fragAngle: 360
         homingPower: 0.2
