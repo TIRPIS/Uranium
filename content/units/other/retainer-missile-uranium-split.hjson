@@ -26,7 +26,7 @@ shootVolume: 0.4
       type: ExplosionBulletType
 buildingDamageMultiplier: 0.25
 armorMultiplier: 0.6
-      splashDamage: 100
+      splashDamage: 130
         splashDamageRadius: 40
       buildingDamageMultiplier: 0.25
       hitEffect: colorSpark
