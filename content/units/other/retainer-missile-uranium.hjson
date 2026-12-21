@@ -25,7 +25,7 @@ shootVolume: 0.8
     bullet: {
       type: ExplosionBulletType
 buildingDamageMultiplier: 0.25
-      splashDamage: 180
+      splashDamage: 200
 armorMultiplier: 0.45
         splashDamageRadius: 40
       hitEffect: regenSuppressParticle
@@ -45,6 +45,8 @@ armorMultiplier: 0.45
       lifetime: 0
       damage: 0
       collides: false
+      status: sapped
+      statusDuration: 180
    }
   } 
 }
