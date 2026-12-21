@@ -1,6 +1,6 @@
 type: missile
 template: MissileUnitType
-health: 240
+health: 300
 flying: true
 speed: 4
 physics: false
@@ -25,7 +25,7 @@ shootVolume: 0.8
     bullet: {
       type: ExplosionBulletType
 buildingDamageMultiplier: 0.25
-      splashDamage: 200
+      splashDamage: 180
 armorMultiplier: 0.45
         splashDamageRadius: 40
       hitEffect: regenSuppressParticle
