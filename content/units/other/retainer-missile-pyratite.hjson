@@ -3,7 +3,7 @@ template: MissileUnitType
 flying: true
 speed: 4
 physics: false
-health: 200
+health: 250
 lifetime: 200
 rotateSpeed: 0.8
 homingDelay: 3
@@ -24,7 +24,7 @@ shootSound: blockExplodeFlammable
 shootVolume: 1
     bullet: {
       type: ExplosionBulletType
-      splashDamage: 500
+      splashDamage: 400
         splashDamageRadius: 60
       buildingDamageMultiplier: 0.25
       hitEffect: hitLaserBlast
