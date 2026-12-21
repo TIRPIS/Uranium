@@ -35,6 +35,8 @@ armorMultiplier: 0.6
       shootColor: C0ECFF
       hitSize: 4
       collidesAir: false
+      status: sapped
+      statusDuration: 120
 fragBullets: 1
    fragBullet: {
       type: ArtilleryBulletType
