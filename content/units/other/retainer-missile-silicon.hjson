@@ -3,7 +3,7 @@ template: MissileUnitType
 flying: true
 speed: 4
 physics: false
-health: 170
+health: 200
 lifetime: 200
 rotateSpeed: 2.4
 homingDelay: 3
