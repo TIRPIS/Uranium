@@ -124,8 +124,8 @@ trailChance: 1
     speed: 4.5
 knockback: 1
     lifetime: 95
-lifeScaleRandMax: 1.08
-lifeScaleRandMin: 0.95
+lifeScaleRandMax: 1.1
+lifeScaleRandMin: 0.99
     width: 10
     height: 15
 homingPower: 0.14
