@@ -12,6 +12,7 @@ smokeEffect: shootBigSmoke
 shootEffect: hitFlameSmall
 // shootColor: FEB380
 shootSoundVolume: 0.75
+targetInterval: 5
 category: turret
 reload: 6.3
 shake: 0.8
