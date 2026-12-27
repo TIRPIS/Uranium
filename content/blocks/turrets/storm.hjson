@@ -57,7 +57,7 @@ ammoTypes: {
     width: 4
     height: 15
     buildingDamageMultiplier: 0.2
-    damage: 35
+    damage: 40
     speed: 10
     lifetime: 24
     //shootEffect: shootBig
