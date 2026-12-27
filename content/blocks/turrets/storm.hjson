@@ -5,13 +5,13 @@ size: 3
 health: 1200
 range: 240
 rotateSpeed: 7
-shootSound: shootDisperse
-soundPitchMax: 1.25
-soundPitchMin: 1.1
+shootSound: shootSalvo
+soundPitchMax: 1.35
+soundPitchMin: 1.2
 smokeEffect: shootBigSmoke
 shootEffect: hitFlameSmall
 // shootColor: FEB380
-shootSoundVolume: 0.75
+shootSoundVolume: 0.8
 targetInterval: 5
 category: turret
 reload: 6.3
@@ -78,7 +78,7 @@ titanium: {
     trailWidth: 1
     trailLength: 2
     trailColor:74A1E8
-    armorMultiplier: 0.8
+    reloadMultiplier: 1.2
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
     shrinkY: 0
@@ -96,7 +96,7 @@ uranium: {
     damage: 35
     speed: 10
     lifetime: 24
-    armorMultiplier: 0.6
+    armorMultiplier: 0.7
     trailChance: -1
     trailWidth: 1
     trailLength: 2
