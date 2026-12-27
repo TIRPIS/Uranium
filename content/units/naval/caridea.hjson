@@ -5,7 +5,7 @@ immunities: [wet]
 itemCapacity: 0
 targetAir: false
 health: 200
-armor: 2
+armor: 1
 speed: 1
 drag: 0.13
 hitSize: 10
