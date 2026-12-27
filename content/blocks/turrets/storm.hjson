@@ -4,7 +4,7 @@ description: .
 size: 3
 health: 1200
 range: 240
-rotateSpeed: 10
+rotateSpeed: 7
 shootSound: shootDisperse
 soundPitchMax: 1.25
 soundPitchMin: 1.1
