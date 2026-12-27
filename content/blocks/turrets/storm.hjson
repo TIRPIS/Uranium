@@ -13,7 +13,7 @@ shootSoundVolume: 0.7
 category: turret
 reload: 6.6
 shake: 1
-recoil: 0
+recoil: 2
 shootY: 8.75
 cooldownTime: 1500
 inaccuracy: 1.5
