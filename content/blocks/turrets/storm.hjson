@@ -109,7 +109,6 @@ type: RegionPart
       suffix: -back
       mirror: false
       under: false
-heatProgress: recoil
 }
 {
 type: RegionPart
@@ -117,7 +116,6 @@ type: RegionPart
       mirror: false
       under: true
       progress: recoil
-heatProgress: recoil
       moveY: -2
     }
 ]
