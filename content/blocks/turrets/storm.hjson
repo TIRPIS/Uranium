@@ -6,12 +6,12 @@ health: 1200
 range: 240
 rotateSpeed: 10
 shootSound: shootDisperse
-soundPitchMax: 1.35
-soundPitchMin: 1.2
+soundPitchMax: 1.25
+soundPitchMin: 1.1
 smokeEffect: shootBigSmoke
 shootEffect: hitFlameSmall
 // shootColor: FEB380
-shootSoundVolume: 0.65
+shootSoundVolume: 0.75
 category: turret
 reload: 6.3
 shake: 0.8
@@ -29,9 +29,9 @@ coolant: {
   amount: 0.35
 }
 coolantMultiplier: 1.4
-liquidCapacity: 20
+liquidCapacity: 30
 ammoPerShot: 1
-  maxAmmo: 45
+  maxAmmo: 30
 requirements: [
 uranium/120
 plastanium/400
@@ -51,15 +51,14 @@ preset: sporelake
 researchMultiplier: 7
 ammoTypes: {
   lead: {
-  cooldownTime: 150
     type: BasicBulletType
     ammoMultiplier: 5
     width: 4
-    height: 10
+    height: 15
     buildingDamageMultiplier: 0.2
     damage: 35
-    speed: 8
-    lifetime: 30
+    speed: 10
+    lifetime: 24
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
     shrinkY: 0
@@ -69,11 +68,11 @@ titanium: {
     type: BasicBulletType
     ammoMultiplier: 6
     width: 4
-    height: 10
+    height: 15
     buildingDamageMultiplier: 0.2
     damage: 35
-    speed: 8
-    lifetime: 30
+    speed: 10
+    lifetime: 24
     armorMultiplier: 0.8
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
@@ -87,11 +86,11 @@ uranium: {
     type: BasicBulletType
     ammoMultiplier: 7
     width: 4
-    height: 10
+    height: 15
     buildingDamageMultiplier: 0.2
     damage: 35
-    speed: 8
-    lifetime: 30
+    speed: 10
+    lifetime: 24
     armorMultiplier: 0.6
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
