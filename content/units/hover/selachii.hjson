@@ -13,7 +13,7 @@ rotateSpeed: 2
 accel: 0.045
 groundLayer: 60
 health: 10000
-armor: 4
+armor: 17
 hitSize: 41
 canDrown: false
 //researchCostMultiplier: 5
