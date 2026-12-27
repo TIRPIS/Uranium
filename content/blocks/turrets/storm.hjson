@@ -74,8 +74,9 @@ titanium: {
     speed: 10
     lifetime: 24
     trailChance: -1
-    trailWidth: 2
-    trailLength: 4
+    trailWidth: 1
+    trailLength: 2
+    trailColor:74A1E8
     armorMultiplier: 0.8
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
@@ -96,8 +97,9 @@ uranium: {
     lifetime: 24
     armorMultiplier: 0.6
     trailChance: -1
-    trailWidth: 2
-    trailLength: 4
+    trailWidth: 1
+    trailLength: 2
+    trailColor: D1EFFF
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
     shrinkY: 0
