@@ -6,18 +6,21 @@ health: 1200
 range: 240
 rotateSpeed: 10
 shootSound: shootDisperse
+soundPitchMax: 1.45
+soundPitchMin: 1.3
 smokeEffect: shootBigSmoke
 shootEffect: hitFlameSmall
 // shootColor: FEB380
 shootSoundVolume: 0.7
 category: turret
-reload: 6.6
+reload: 6.3
 shake: 1
 recoil: 0.8
 shootY: 8.75
 cooldownTime: 150
 inaccuracy: 1.5
 ejectEffect: casing2
+ammoEjectBack: 4
 maxAmmo: 50
 coolant: {
   type: ConsumeCoolant
@@ -50,8 +53,8 @@ ammoTypes: {
   lead: {
     type: BasicBulletType
     ammoMultiplier: 5
-    width: 8
-    height: 17
+    width: 4
+    height: 10
     buildingDamageMultiplier: 0.2
     damage: 35
     speed: 8
@@ -64,8 +67,8 @@ ammoTypes: {
 titanium: {
     type: BasicBulletType
     ammoMultiplier: 6
-    width: 8
-    height: 17
+    width: 4
+    height: 10
     buildingDamageMultiplier: 0.2
     damage: 35
     speed: 8
@@ -82,8 +85,8 @@ titanium: {
 uranium: {
     type: BasicBulletType
     ammoMultiplier: 7
-    width: 8
-    height: 17
+    width: 4
+    height: 10
     buildingDamageMultiplier: 0.2
     damage: 35
     speed: 8
