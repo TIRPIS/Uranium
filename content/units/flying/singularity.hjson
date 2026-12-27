@@ -1,7 +1,7 @@
 name: Singularity
 description: .
 health: 21000
-armor: 20
+armor: 23
 speed: 0.75
 drag: 0.08
 flying: true
