@@ -71,14 +71,14 @@ titanium: {
     width: 4
     height: 15
     buildingDamageMultiplier: 0.2
-    damage: 30
+    damage: 35
     speed: 10
     lifetime: 24
     trailChance: -1
     trailWidth: 1
     trailLength: 2
     trailColor:74A1E8
-    reloadMultiplier: 1.2
+    reloadMultiplier: 1.35
     //shootEffect: shootBig
    //smokeEffect: shootBigSmoke
     shrinkY: 0
@@ -96,7 +96,7 @@ uranium: {
     damage: 35
     speed: 10
     lifetime: 24
-    armorMultiplier: 0.55
+    armorMultiplier: 0.65
     trailChance: -1
     trailWidth: 1
     trailLength: 2
