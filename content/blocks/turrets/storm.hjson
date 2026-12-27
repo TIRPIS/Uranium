@@ -4,8 +4,8 @@ description: .
 size: 3
 health: 1200
 range: 240
-rotateSpeed: 12
-shootSound: shootDiffuse
+rotateSpeed: 10
+shootSound: shootDisperse
 smokeEffect: shootBigSmoke
 shootEffect: hitFlameSmall
 // shootColor: FEB380
@@ -13,9 +13,9 @@ shootSoundVolume: 0.7
 category: turret
 reload: 6.6
 shake: 1
-recoil: 2
+recoil: 0.8
 shootY: 8.75
-cooldownTime: 1500
+cooldownTime: 150
 inaccuracy: 1.5
 ejectEffect: casing2
 maxAmmo: 60
