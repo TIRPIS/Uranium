@@ -71,7 +71,7 @@ titanium: {
     width: 4
     height: 15
     buildingDamageMultiplier: 0.2
-    damage: 35
+    damage: 30
     speed: 10
     lifetime: 24
     trailChance: -1
@@ -96,7 +96,7 @@ uranium: {
     damage: 35
     speed: 10
     lifetime: 24
-    armorMultiplier: 0.7
+    armorMultiplier: 0.55
     trailChance: -1
     trailWidth: 1
     trailLength: 2
