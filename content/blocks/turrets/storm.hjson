@@ -18,7 +18,7 @@ shootY: 8.75
 cooldownTime: 150
 inaccuracy: 1.5
 ejectEffect: casing2
-maxAmmo: 60
+maxAmmo: 50
 coolant: {
   type: ConsumeCoolant
   allowGas: false
