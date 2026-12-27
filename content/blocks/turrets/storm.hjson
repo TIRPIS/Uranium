@@ -21,7 +21,7 @@ cooldownTime: 150
 inaccuracy: 1.5
 ammoUseEffect: casing2
 ammoEjectBack: 4
-maxAmmo: 50
+maxAmmo: 30
 coolant: {
   type: ConsumeCoolant
   allowGas: false
