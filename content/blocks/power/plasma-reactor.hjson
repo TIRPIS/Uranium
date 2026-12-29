@@ -14,11 +14,11 @@ phase-fabric/230
 ]
 hasLiquids: true
 consumes: {
-  liquid: cryofluid/1.5
+  liquid: cryofluid/0.4
   items: [
-    uranium/3
+    uranium/2
     blast-compound/1
-    surge-alloy/2
+    surge-alloy/1
     ]
 }
 outputLiquid: liquid-plasma/1
