@@ -1,15 +1,15 @@
 name: "uranium"
 description:
 '''
+Mod that add uranium, turrets, and units to Serpulo
 101% radioactive!
 
-
-wip but im lazy
+wip
 '''
 author: "THT 2"
 minGameVersion: 160.4
 version: "0.8.3"
 displayName: "Uranium"
-subtitle: "Mod that add uranium, turrets, and units.
+subtitle: "Uranium, turrets and units to Serpulo"
 Languages: English, Russian"
 repo: "TIRPIS/Uranium"
