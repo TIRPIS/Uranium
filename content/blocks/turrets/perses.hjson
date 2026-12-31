@@ -3,7 +3,7 @@ name: Perses
 description: .
 size: 5
 health: 9200
-range: 960
+range: 945
 rotateSpeed: 0.45
 targetAir: true
 targetGround: false
@@ -52,8 +52,8 @@ trailChance: -1
     trailLength: 30
     speed: 6
 knockback: 6
-    lifetime: 150
-maxRange: 960
+    lifetime: 130
+maxRange: 945
 shootCone: 30
     width: 13
     height: 20
@@ -67,8 +67,8 @@ titanExplosionLarge
 titanSmokeLarge
 ]
 hitColor: FF795E
-    damage: 200
-    splashDamage: 2300
+    damage: 2000
+    splashDamage: 2000
     splashDamageRadius: 110
     splashDamagePierce: true
     status: blasted
