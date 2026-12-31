@@ -1,7 +1,7 @@
 captureWave: 26
 planet: serpulo
 sector: 31
-difficulty: 4
+difficulty: 8
   research: {
   parent: impact0078
   objectives: [
