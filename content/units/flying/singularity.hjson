@@ -237,7 +237,7 @@ reload: 70
 range: 200
 shootY: 12
   recoil: 1.5
-rotateSpeed: 1.5
+rotateSpeed: 1.8
 shootSound: shootArtillery
 hitSound: blockExplodeFlammable
 despawnSound: acceleratorLightning1
@@ -259,8 +259,8 @@ knockback: 3.2
     height: 12
 hitEffect: launchPod
 shootEffect: shootBigSmoke2
-    damage: 70
-    splashDamage: 35
+    damage: 55
+    splashDamage: 70
     splashDamageRadius: 25
     splashDamagePierce: true
     despawnSound: explosionTitan
@@ -283,7 +283,7 @@ reload: 75
 range: 200
 shootY: 12
   recoil: 1.5
-rotateSpeed: 1.5
+rotateSpeed: 1.8
 shootSound: shootArtillery
 hitSound: blockExplodeFlammable
 despawnSound: acceleratorLightning1
@@ -305,8 +305,8 @@ knockback: 3.2
     height: 12
 hitEffect: launchPod
 shootEffect: shootBigSmoke2
-    damage: 70
-    splashDamage: 35
+    damage: 55
+    splashDamage: 70
     splashDamageRadius: 25
     splashDamagePierce: true
     despawnSound: explosionTitan
