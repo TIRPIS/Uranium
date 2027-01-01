@@ -259,8 +259,8 @@ knockback: 3.2
     height: 12
 hitEffect: launchPod
 shootEffect: shootBigSmoke2
-    damage: 55
-    splashDamage: 70
+    damage: 65
+    splashDamage: 60
     splashDamageRadius: 25
     splashDamagePierce: true
     despawnSound: explosionTitan
@@ -305,8 +305,8 @@ knockback: 3.2
     height: 12
 hitEffect: launchPod
 shootEffect: shootBigSmoke2
-    damage: 55
-    splashDamage: 70
+    damage: 65
+    splashDamage: 60
     splashDamageRadius: 25
     splashDamagePierce: true
     despawnSound: explosionTitan
