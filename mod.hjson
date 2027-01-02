@@ -11,7 +11,7 @@ wip
 '''
 author: "THT 2"
 minGameVersion: 160.4
-version: "0.8.3"
+version: "0.9"
 displayName: "Uranium"
 subtitle: "Uranium, turrets and units to Serpulo"
 Languages: English, Russian"
