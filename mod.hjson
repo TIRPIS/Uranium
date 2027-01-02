@@ -6,12 +6,10 @@ Mod that add uranium, turrets, and units to Serpulo
 Available in Russian and English languages!
 
 The mod doesn't have a server, but you can find me (the author)on the official Mindustry Discord server. I'm xirt0499
-
-wip
 '''
 author: "THT 2"
 minGameVersion: 160.4
-version: "0.9"
+version: "1.0"
 displayName: "Uranium"
 subtitle: "Uranium, turrets and units to Serpulo"
 Languages: English, Russian"
